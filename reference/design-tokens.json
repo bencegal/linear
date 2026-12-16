@@ -1,0 +1,686 @@
+{
+  "meta": {
+    "date": "2026-12-16",
+    "scope": "Authenticated Linear web application, default font size, Brave, CSS px, DPR 2. Research reconstruction.",
+    "format": "CSS strings and numeric px in *Px groups. Sample dimensions depend on content and viewport. Resolve themes.<id>.color.<role> without blending palettes.",
+    "evidence": "Semantic keys and spacing scale are editorial. Values are computed, declared, or measured geometry. shared groups are reusable recommendations from the observed samples, with most specialized measurements from Dark. See DESIGN.md and COMPONENTS.md.",
+    "missing": "An absent key has no verified value. Never merge darkOnly into another theme."
+  },
+  "shared": {
+    "font": {
+      "sans": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", \"Linear Thai\", sans-serif",
+      "monoDeclared": "\"Berkeley Mono\", \"SFMono Regular\", Consolas, \"Liberation Mono\", Menlo, Courier, monospace",
+      "root": "16px",
+      "declaredSizes": {
+        "large": "1.125rem",
+        "micro": ".6875rem",
+        "mini": ".75rem",
+        "regular": ".9375rem",
+        "small": ".8125rem",
+        "title1": "2.25rem",
+        "title2": "1.5rem",
+        "title3": "1.25rem"
+      },
+      "declaredWeights": {
+        "bold": 700,
+        "light": 300,
+        "medium": 500,
+        "normal": 450,
+        "semibold": 600
+      },
+      "roles": {
+        "location": {
+          "size": "13px",
+          "lineHeight": "normal",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "navigation": {
+          "size": "13px",
+          "lineHeight": "normal",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "navigationSection": {
+          "size": "12px",
+          "lineHeight": "normal",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "viewTab": {
+          "size": "12px",
+          "lineHeight": "normal",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "issueTitle": {
+          "size": "24px",
+          "lineHeight": "32px",
+          "weight": 600,
+          "letterSpacing": "-0.16px"
+        },
+        "projectTitle": {
+          "size": "24px",
+          "lineHeight": "32px",
+          "weight": 600,
+          "letterSpacing": "-0.16px"
+        },
+        "settingsTitle": {
+          "size": "24px",
+          "lineHeight": "32px",
+          "weight": 500,
+          "letterSpacing": "-0.16px"
+        },
+        "composerTitle": {
+          "size": "18px",
+          "lineHeight": "24px",
+          "weight": 600,
+          "letterSpacing": "-0.12px"
+        },
+        "body": {
+          "size": "15px",
+          "lineHeight": "24px",
+          "weight": 450,
+          "letterSpacing": "-0.1px"
+        },
+        "activityHeading": {
+          "size": "15px",
+          "lineHeight": "23px",
+          "weight": 600,
+          "letterSpacing": "normal"
+        },
+        "milestoneTitle": {
+          "size": "15px",
+          "lineHeight": "23px",
+          "weight": 600,
+          "letterSpacing": "-0.1px"
+        },
+        "issueRow": {
+          "size": "13px",
+          "lineHeight": "normal",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "issueId": {
+          "size": "13px",
+          "lineHeight": "normal",
+          "weight": 450,
+          "letterSpacing": "-0.26px"
+        },
+        "metadata": {
+          "size": "12px",
+          "lineHeight": "normal",
+          "weight": 450,
+          "letterSpacing": "normal"
+        },
+        "activityTime": {
+          "size": "12px",
+          "lineHeight": "16.8px",
+          "weight": 450,
+          "letterSpacing": "normal"
+        },
+        "menuItem": {
+          "size": "13px",
+          "lineHeight": "normal",
+          "weight": 450,
+          "letterSpacing": "normal"
+        },
+        "shortcut": {
+          "size": "11px",
+          "lineHeight": "12.1px",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "tooltip": {
+          "size": "11px",
+          "lineHeight": "16.5px",
+          "weight": 450,
+          "letterSpacing": "normal"
+        },
+        "commandItem": {
+          "size": "13px",
+          "lineHeight": "15.6px",
+          "weight": 450,
+          "letterSpacing": "normal"
+        },
+        "search": {
+          "size": "13px",
+          "lineHeight": "22px",
+          "weight": 450,
+          "letterSpacing": "normal"
+        },
+        "formInput": {
+          "size": "13px",
+          "lineHeight": "normal",
+          "weight": 400,
+          "letterSpacing": "normal"
+        },
+        "primaryButton": {
+          "size": "12px",
+          "lineHeight": "normal",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "calendarMonth": {
+          "size": "11px",
+          "lineHeight": "normal",
+          "weight": 500,
+          "letterSpacing": "normal"
+        },
+        "settingsSection": {
+          "size": "15px",
+          "lineHeight": "23px",
+          "weight": 500,
+          "letterSpacing": "normal"
+        }
+      }
+    },
+    "spacePx": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      24,
+      32,
+      48
+    ],
+    "layoutPx": {
+      "desktop": {
+        "viewport": [
+          1512,
+          812
+        ],
+        "rail": 48,
+        "secondaryNav": 252,
+        "totalNav": 300,
+        "main": [
+          1204,
+          796
+        ],
+        "outerMarginTRBL": [
+          8,
+          8,
+          8,
+          0
+        ],
+        "frameRadius": 12,
+        "frameBorder": 0.5,
+        "locationBar": 44,
+        "locationInner": 43.5,
+        "viewBandDerived": 44,
+        "navInset": 12,
+        "groupInset": 8,
+        "issueDetailsAside": 350,
+        "projectAside": 400,
+        "issueTextSample": 651.18,
+        "issuePropertyGroupSample": 379.91,
+        "projectTextSample": 707,
+        "settingsNav": 235,
+        "settingsGroup": 640,
+        "settingsHeading": 608,
+        "settingsModal": [
+          1019,
+          568.4
+        ],
+        "settingsModalNav": 240
+      },
+      "width1024": {
+        "issueText": 667,
+        "main": 716,
+        "issueTextInset": 24
+      },
+      "width720": {
+        "rail": 48,
+        "drawer": 330,
+        "main": 672,
+        "issueText": 624,
+        "issueTextInset": 24
+      },
+      "width390": {
+        "mainHeight": 736,
+        "bottomNav": [
+          302,
+          56
+        ],
+        "bottomNavOrigin": [
+          12,
+          744
+        ]
+      }
+    },
+    "componentPx": {
+      "navItem": {
+        "height": 28,
+        "radius": 8,
+        "paddingTRBL": [
+          0,
+          9,
+          0,
+          8
+        ]
+      },
+      "railAction": {
+        "size": 32,
+        "radius": 8
+      },
+      "viewTab": {
+        "height": 28,
+        "paddingX": 10,
+        "gap": 8,
+        "radius": 9999
+      },
+      "issueRow": {
+        "height": 44,
+        "groupHeight": 36,
+        "insetX": 8,
+        "radius": 8,
+        "idSlotSample": 45,
+        "checkbox": 14,
+        "priority": 16,
+        "status": 14,
+        "avatar": 18
+      },
+      "badge": {
+        "height": 24,
+        "radius": 48,
+        "border": 0.5,
+        "paddingX": 8,
+        "dot": 9
+      },
+      "projectRow": {
+        "height": 48,
+        "sortHeight": 24
+      },
+      "projectBoardCardSample": {
+        "width": 328,
+        "height": 120,
+        "radius": 8,
+        "paddingYX": [
+          5,
+          6
+        ]
+      },
+      "timeline": {
+        "rowDeclared": 72,
+        "barDeclared": 24
+      },
+      "settingsRow": {
+        "minHeight": 60,
+        "padding": 16,
+        "gap": 12,
+        "radius": 10
+      },
+      "settingsInput": {
+        "sizeSample": [
+          256,
+          32
+        ],
+        "paddingYX": [
+          6,
+          12
+        ],
+        "radius": 8
+      },
+      "switch": {
+        "size": [
+          30,
+          20
+        ],
+        "thumb": 14,
+        "border": 3,
+        "radius": 72
+      },
+      "statusMenu": {
+        "sizeSample": [
+          207,
+          241.5
+        ],
+        "radius": 12,
+        "border": 0.5,
+        "rowHeight": 32,
+        "searchHeight": 36,
+        "optionPaddingTRBL": [
+          0,
+          18,
+          0,
+          14
+        ]
+      },
+      "primarySplit": {
+        "height": 24,
+        "paddingX": 8,
+        "segment": 24,
+        "radiusOutside": 9999
+      },
+      "composerSample": {
+        "size": [
+          750,
+          225
+        ],
+        "top": 106,
+        "radius": 21,
+        "edge": 0.5
+      },
+      "commandSample": {
+        "size": [
+          720,
+          450
+        ],
+        "top": 106,
+        "radius": 12,
+        "optionHeight": 46,
+        "inputHeight": 40
+      },
+      "tooltipSample": {
+        "paddingYX": [
+          5,
+          8
+        ],
+        "gap": 8,
+        "radius": 8
+      },
+      "icon": {
+        "navigation": 14,
+        "toolbar": 14,
+        "priority": 16,
+        "workspace": 24,
+        "sampleStroke": 1.5
+      }
+    },
+    "motion": {
+      "declared": {
+        "highlightFadeIn": "0s",
+        "highlightFadeOut": ".15s",
+        "quickTransition": ".1s",
+        "regularTransition": ".25s",
+        "slowTransition": ".35s"
+      },
+      "primary": "border 0.15s, background-color 0.15s, color 0.15s, opacity 0.15s",
+      "viewTab": "border 0.15s, background-color 0.15s, color 0.15s, opacity 0.15s",
+      "comment": "border-color 0.15s ease-in-out",
+      "switch": "background-color 0.15s ease-out, opacity 0.15s ease-out",
+      "thumbOn": "left 0.1s ease-out 0.05s, right 0.1s ease-out",
+      "thumbOff": "left 0.1s ease-out, right 0.1s ease-out 0.05s"
+    },
+    "opacity": {
+      "composerTeamDisabled": 0.6,
+      "displayOrderingDisabled": 0.5,
+      "cycleRuleDisabled": 0.5
+    },
+    "focus": {
+      "declaredWidth": "1px"
+    }
+  },
+  "themes": {
+    "light": {
+      "name": "Light",
+      "color": {
+        "surface": {
+          "main": "lch(97.94 0.5 282)",
+          "sidebar": "lch(94.44 0.5 282)",
+          "secondary": "lch(92.44% 0.5 282 / 1)",
+          "tertiary": "lch(90.94% 0.5 282 / 1)",
+          "group": "lch(94.44 0.5 282)",
+          "menu": "lch(100 0 282)",
+          "composer": "lch(96.5 0 282)",
+          "composerEdge": "lch(100 0 282)",
+          "preferences": "lch(94.44 0.5 282)"
+        },
+        "text": {
+          "primary": "lch(9.794% 0 282 / 1)",
+          "secondary": "lch(19.588% 1.25 282 / 1)",
+          "muted": "lch(39.176% 1.25 282 / 1)",
+          "faint": "lch(64.64% 1.25 282 / 1)",
+          "menu": "lch(20 1 282)",
+          "menuSelected": "lch(10 0 282)",
+          "shortcut": "lch(40 1 282)",
+          "navIconInactive": "lch(37.776 1.25 282)",
+          "navIconCurrent": "lch(18.888 1.25 282)",
+          "issueId": "lch(39.176 1.25 282)",
+          "badge": "lch(39.176 1.25 282)",
+          "composerBody": "lch(20 1 282)"
+        },
+        "border": {
+          "frame": "lch(89.84 0 282)",
+          "headerSeparator": "lch(89.84 0 282)",
+          "primary": "lch(95.24% 0 282 / 1)",
+          "secondary": "lch(88.49% 0 282 / 1)",
+          "tertiary": "lch(84.44% 0 282 / 1)",
+          "menu": "lch(91.9 0 282)",
+          "badge": "lch(84.44 0 282)",
+          "checkbox": "lch(52.04 0 282)"
+        },
+        "action": {
+          "primary": "lch(53 52.26 286.91)",
+          "onPrimary": "lch(100 5 286.91)",
+          "primaryHover": "lch(47 50.26 286.91)",
+          "focusRingDeclared": "#6d78d5",
+          "iconButton": "lch(99.997 0.5 282)",
+          "composerProperty": "lch(100 0 282)",
+          "teamDisabledFill": "lch(100 0 282)",
+          "teamDisabledText": "lch(40 1 282)",
+          "switchOn": "lch(53 52.26 286.91)",
+          "switchOff": "lch(82.484 0.054 281.837)"
+        },
+        "selection": {
+          "navigation": "lch(89.54 0.5 282)",
+          "tab": "lch(93.483 0.5 282)",
+          "tabRest": "lch(99.997 0.5 282)",
+          "rowHover": "lch(94.44 0.5 282)",
+          "rowChecked": "lch(92.254 5.903 282.518)"
+        },
+        "issueStatus": {
+          "backlog": "lch(67.969 3.577 260.65)",
+          "todo": "lch(67.969 0 139.088)",
+          "inProgress": "lch(80 90 85)",
+          "done": "lch(48 59.31 288.43)",
+          "canceled": "rgb(149, 162, 179)",
+          "duplicate": "rgb(149, 162, 179)"
+        },
+        "priority": {
+          "high": "lch(39.176 1.25 282)"
+        }
+      },
+      "shadow": {
+        "frame": "lch(0 0 0 / 0.02) 0px 3px 6px -2px, lch(0 0 0 / 0.04) 0px 1px 1px 0px",
+        "menu": "lch(0 0 0 / 0.02) 0px 6px 18px 0px, lch(0 0 0 / 0.04) 0px 3px 9px 0px, lch(0 0 0 / 0.04) 0px 1px 1px 0px",
+        "composer": "lch(0 0 0 / 0.08) 0px 9px 48px 0px, lch(0 0 0 / 0.1) 0px 6px 24px 0px, lch(0 0 0 / 0.04) 0px 1px 1px 0px",
+        "viewTabSelectedAfter": "lch(0 0 0 / 0.09) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      }
+    },
+    "dark": {
+      "name": "Dark",
+      "color": {
+        "surface": {
+          "main": "lch(5.52 0.4 272)",
+          "sidebar": "lch(2.595 0.4 272)",
+          "secondary": "lch(7.32% 0.85 272 / 1)",
+          "tertiary": "lch(8.22% 1.3 272 / 1)",
+          "group": "lch(9.232 0.85 272)",
+          "menu": "lch(12.72 0.85 272)",
+          "composer": "lch(6.307 0.85 272)",
+          "composerEdge": "lch(9.232 0.85 272)",
+          "preferences": "color(srgb 0.0897829 0.0910668 0.0947795)"
+        },
+        "text": {
+          "primary": "lch(100% 0 272 / 1)",
+          "secondary": "lch(90.451% 1.2 272 / 1)",
+          "muted": "lch(61.803% 1.2 272 / 1)",
+          "faint": "lch(36.975% 1.2 272 / 1)",
+          "menu": "lch(91.178 1.425 272)",
+          "menuSelected": "lch(100 0 272)",
+          "shortcut": "lch(64.714 1.425 272)",
+          "navIconInactive": "lch(60.621 1.2 272)",
+          "navIconCurrent": "lch(90.155 1.2 272)",
+          "issueId": "lch(61.803 1.2 272)",
+          "badge": "lch(61.803 1.2 272)",
+          "composerBody": "lch(90.826 1.425 272)"
+        },
+        "border": {
+          "frame": "lch(13.08 1.48 272)",
+          "headerSeparator": "lch(13.08 1.48 272)",
+          "primary": "lch(9.84% 1.48 272 / 1)",
+          "secondary": "lch(14.16% 1.48 272 / 1)",
+          "tertiary": "lch(16.32% 1.48 272 / 1)",
+          "menu": "lch(25.68 1.93 272)",
+          "badge": "lch(16.32 1.48 272)",
+          "checkbox": "lch(48.72 1.48 272)"
+        },
+        "action": {
+          "primary": "lch(47.918 59.303 288.421)",
+          "onPrimary": "lch(100 5 288.421)",
+          "primaryHover": "lch(52.418 61.103 288.421)",
+          "focusRingDeclared": "#5e69d1",
+          "iconButton": "lch(10.149 0.689 272)",
+          "composerProperty": "lch(17.574 1.589 272)",
+          "teamDisabledFill": "lch(17.574 1.589 272)",
+          "teamDisabledText": "lch(64.805 1.65 272)",
+          "switchOn": "lch(47.918 59.303 288.421)",
+          "switchOff": "lch(48.296 1.13 271.996)"
+        },
+        "selection": {
+          "navigation": "lch(13.845 1.3 272)",
+          "tab": "lch(16.706 0.979 272)",
+          "tabRest": "lch(10.149 0.593 272)",
+          "rowHover": "lch(9.345 0.85 272)",
+          "rowChecked": "lch(12.141 17.792 286.445)"
+        },
+        "issueStatus": {
+          "backlog": "rgb(190, 194, 200)",
+          "todo": "rgb(226, 226, 226)",
+          "inProgress": "lch(80 90 85)",
+          "done": "lch(48 59.31 288.43)",
+          "canceled": "rgb(149, 162, 179)",
+          "duplicate": "rgb(149, 162, 179)"
+        },
+        "priority": {
+          "high": "lch(61.803 1.2 272)"
+        }
+      },
+      "shadow": {
+        "frame": "lch(0 0 0 / 0.3) 0px 0.5px 1px 1px",
+        "menu": "lch(0 0 0 / 0.125) 0px 3px 8px 0px, lch(0 0 0 / 0.125) 0px 2px 5px 0px, lch(0 0 0 / 0.125) 0px 1px 1px 0px",
+        "composer": "lch(0 0 0 / 0.1) 0px 4px 40px 0px, lch(0 0 0 / 0.125) 0px 3px 20px 0px, lch(0 0 0 / 0.125) 0px 3px 12px 0px, lch(0 0 0 / 0.125) 0px 2px 8px 0px, lch(0 0 0 / 0.125) 0px 1px 1px 0px",
+        "viewTabSelectedAfter": "lch(100 0 0 / 0.137) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      }
+    },
+    "classicDark": {
+      "name": "Classic Dark",
+      "color": {
+        "surface": {
+          "main": "lch(12.236 2.213 272.695)",
+          "sidebar": "lch(8.986 2.213 272.695)",
+          "secondary": "lch(14.236% 2.713 272.695 / 1)",
+          "tertiary": "lch(15.236% 3.213 272.695 / 1)",
+          "group": "lch(16.361 2.713 272.695)",
+          "menu": "lch(20.236 2.713 272.695)",
+          "composer": "lch(13.111 2.713 272.695)",
+          "composerEdge": "lch(16.361 2.713 272.695)",
+          "preferences": "color(srgb 0.142652 0.147312 0.161119)"
+        },
+        "text": {
+          "primary": "lch(100% 0 272.695 / 1)",
+          "secondary": "lch(91.224% 2.106 272.695 / 1)",
+          "muted": "lch(64.894% 2.106 272.695 / 1)",
+          "faint": "lch(42.076% 2.106 272.695 / 1)",
+          "menu": "lch(92.024 2.356 272.695)",
+          "menuSelected": "lch(100 0 272.695)",
+          "shortcut": "lch(68.094 2.356 272.695)",
+          "navIconInactive": "lch(63.594 2.106 272.695)",
+          "navIconCurrent": "lch(90.899 2.106 272.695)",
+          "issueId": "lch(64.894 2.106 272.695)",
+          "badge": "lch(64.894 2.106 272.695)",
+          "composerBody": "lch(91.636 2.356 272.695)"
+        },
+        "border": {
+          "frame": "lch(20.636 3.413 272.695)",
+          "headerSeparator": "lch(20.636 3.413 272.695)",
+          "primary": "lch(17.036% 3.413 272.695 / 1)",
+          "secondary": "lch(21.836% 3.413 272.695 / 1)",
+          "tertiary": "lch(24.236% 3.413 272.695 / 1)",
+          "menu": "lch(34.636 3.913 272.695)",
+          "badge": "lch(24.236 3.413 272.695)",
+          "checkbox": "lch(60.236 3.413 272.695)"
+        },
+        "action": {
+          "primary": "lch(47.918 59.303 288.421)",
+          "onPrimary": "lch(100 5 288.421)",
+          "primaryHover": "lch(52.918 61.303 288.421)",
+          "focusRingDeclared": "#5e69d1",
+          "iconButton": "lch(17.379 2.534 272.695)",
+          "composerProperty": "lch(25.629 3.534 272.695)",
+          "teamDisabledFill": "lch(25.629 3.534 272.695)",
+          "teamDisabledText": "lch(68.194 2.606 272.695)",
+          "switchOn": "lch(47.918 59.303 288.421)",
+          "switchOff": "lch(50.278 2.182 272.673)"
+        },
+        "selection": {
+          "navigation": "lch(21.486 3.213 272.695)",
+          "tab": "lch(24.664 2.855 272.695)",
+          "tabRest": "lch(17.379 2.427 272.695)",
+          "rowHover": "lch(16.486 2.713 272.695)",
+          "rowChecked": "lch(16.811 15.897 284.723)"
+        },
+        "issueStatus": {
+          "backlog": "rgb(190, 194, 200)",
+          "todo": "rgb(226, 226, 226)",
+          "inProgress": "lch(80 90 85)",
+          "done": "lch(48 59.31 288.43)",
+          "canceled": "rgb(149, 162, 179)",
+          "duplicate": "rgb(149, 162, 179)"
+        },
+        "priority": {
+          "high": "lch(64.894 2.106 272.695)"
+        }
+      },
+      "shadow": {
+        "frame": "lch(0 0 0 / 0.3) 0px 0.5px 1px 1px",
+        "menu": "lch(0 0 0 / 0.125) 0px 3px 8px 0px, lch(0 0 0 / 0.125) 0px 2px 5px 0px, lch(0 0 0 / 0.125) 0px 1px 1px 0px",
+        "composer": "lch(0 0 0 / 0.1) 0px 4px 40px 0px, lch(0 0 0 / 0.125) 0px 3px 20px 0px, lch(0 0 0 / 0.125) 0px 3px 12px 0px, lch(0 0 0 / 0.125) 0px 2px 8px 0px, lch(0 0 0 / 0.125) 0px 1px 1px 0px",
+        "viewTabSelectedAfter": "lch(100 0 0 / 0.164) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+      }
+    }
+  },
+  "darkOnly": {
+    "text": {
+      "navigationInactive": "lch(60.621 1.2 272)",
+      "projectHealthOnTrack": "lch(67.2 64.37 141.95)",
+      "projectPropertyLabel": "lch(63.304 1.425 272)"
+    },
+    "fill": {
+      "bugLabelDot": "rgb(235, 87, 87)",
+      "projectCard": "lch(9.232 0.85 272)",
+      "field": "lch(9.232 0.85 272)",
+      "toolbarHover": "lch(14.777 1.075 272)",
+      "panelTabSelected": "lch(20.418 1.429 272)",
+      "panelTabRest": "lch(13.861 1.043 272)",
+      "displayChipOn": "lch(25.834 1.525 272)",
+      "displayChipOff": "lch(17.349 1.043 272)",
+      "checkboxChecked": "lch(47.918 59.303 288.421)",
+      "switchThumb": "lch(100 5 288.421)"
+    },
+    "field": {
+      "border": "0.5px solid lch(30.833 1.93 272)",
+      "focusedBorder": "0.5px solid lch(28.032 6.93 272)",
+      "focusedOutline": "lch(47.918 59.303 288.421) solid 1px",
+      "searchFocusedOutline": "lch(47.918 59.303 288.421) solid 1px"
+    },
+    "shadow": {
+      "board": "lch(100 0 0 / 0.083) 0px 0px 0px 0.5px, lch(0 0 0 / 0.3) 0px 0.5px 1px 1px",
+      "command": "lch(0 0 0 / 0.1) 0px 4px 40px 0px, lch(0 0 0 / 0.125) 0px 3px 20px 0px, lch(0 0 0 / 0.125) 0px 3px 12px 0px, lch(0 0 0 / 0.125) 0px 2px 8px 0px, lch(0 0 0 / 0.125) 0px 1px 1px 0px",
+      "tooltip": "lch(0 0 0 / 0.3) 0px 0.5px 1px 1px"
+    },
+    "projectStatusStroke": {
+      "backlog": "rgb(242, 153, 74)",
+      "planned": "rgb(215, 216, 219)",
+      "inProgress": "lch(80 90 85)",
+      "completed": "lch(48 59.31 288.43)",
+      "canceled": "rgb(138, 143, 152)"
+    }
+  }
+}
