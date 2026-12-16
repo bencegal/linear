@@ -1,0 +1,16 @@
+/* Optional shadcn adaptation. Append AFTER linear-shadcn.css.
+   These are reassigned measured colors, not the original interaction pairs.
+   Use the opaque --linear-primary-hover on filled primary buttons.
+   Opacity-based hover utilities need separate testing. */
+:root {
+  --primary: oklch(0.556153 0.1350739 275.5277008);
+  --sidebar-primary: oklch(0.556153 0.1350739 275.5277008);
+  --linear-primary-hover: oklch(0.5673804 0.1585273 275.2052786);
+}
+
+.dark,
+.dark[data-linear-theme="classic-dark"] {
+  --primary: oklch(0.5673804 0.1585273 275.2052786);
+  --sidebar-primary: oklch(0.5673804 0.1585273 275.2052786);
+  --linear-primary-hover: oklch(0.556153 0.1350739 275.5277008);
+}
